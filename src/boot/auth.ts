@@ -1,0 +1,1 @@
+import{boot}from'quasar/wrappers';import{useAuthStore}from'src/stores/auth';export default boot(({router})=>{const a=useAuthStore();a.restore();router.beforeEach(to=>{if(to.meta.requiresAuth&&!a.isAuthenticated)return'/login';if(to.path==='/login'&&a.isAuthenticated)return'/';return true})});
