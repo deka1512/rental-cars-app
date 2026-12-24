@@ -1,7 +1,7 @@
 name: Quasar app CI
 on:
   push:
-    branches: [main, feature/quasar-management-app]
+    branches: [feature/quasar-management-app]
   pull_request:
     branches: [main]
 jobs:
